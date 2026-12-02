@@ -1,0 +1,44 @@
+{
+  "name": "mrps-mcp-inspector",
+  "version": "0.11.0",
+  "description": "MrPS MCP Inspector \u2014 audit MCP server configurations, tool risk, permissions and supply-chain signals.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "bin": {
+    "mrps-mcp-inspector": "bin/cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "lib/",
+    "bin/"
+  ],
+  "keywords": [
+    "mcp",
+    "security",
+    "scanner",
+    "supply-chain",
+    "ai-agent",
+    "vulnerability",
+    "prompt-injection",
+    "tool-risk"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/decoy-run/decoy-scan"
+  },
+  "homepage": "https://github.com/decoy-run/decoy-scan",
+  "bugs": {
+    "url": "https://github.com/decoy-run/decoy-scan/issues"
+  },
+  "scripts": {
+    "test": "node --test test/cli.test.mjs test/unit.test.mjs test/probe.test.mjs test/telemetry.test.mjs test/argv.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "author": "MrPS (downstream customization; upstream Decoy Scan attribution retained)"
+}
